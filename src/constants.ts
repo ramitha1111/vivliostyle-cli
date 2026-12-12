@@ -32,9 +32,9 @@ export const CONTAINER_LOCAL_HOSTNAME = 'host.docker.internal';
 // START DEFAULT_BROWSER_VERSIONS
 // prettier-ignore
 export const DEFAULT_BROWSER_VERSIONS = {
-  chrome: {"linux":"158.0.8127.88","linux_arm":"158.0.8127.88","mac":"158.0.8127.88","mac_arm":"158.0.8127.88","win32":"158.0.8127.88","win64":"158.0.8127.88"},
-  chromium: {"linux":"1753808","linux_arm":"1753808","mac":"1753811","mac_arm":"1753798","win32":"1753687","win64":"1753747"},
-  firefox: {"linux":"stable_161.0","linux_arm":"stable_161.0","mac":"stable_161.0","mac_arm":"stable_161.0","win32":"stable_161.0","win64":"stable_161.0"},
+  chrome: {"linux":"159.0.8154.59","linux_arm":"159.0.8154.59","mac":"159.0.8154.59","mac_arm":"159.0.8154.59","win32":"159.0.8154.59","win64":"159.0.8154.59"},
+  chromium: {"linux":"1770903","linux_arm":"1770903","mac":"1770903","mac_arm":"1770903","win32":"1770901","win64":"1770893"},
+  firefox: {"linux":"stable_162.0","linux_arm":"stable_162.0","mac":"stable_162.0","mac_arm":"stable_162.0","win32":"stable_162.0","win64":"stable_162.0"},
 } as const;
 // END DEFAULT_BROWSER_VERSIONS
 
